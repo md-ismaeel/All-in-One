@@ -1,25 +1,51 @@
-// Sum of all number
+// let a = {};
+// let b = { key: "b" };
+// let c = { key: "c" };
 
-const sumOfAllNaturalNums = (n) => {
-  let sum = 0;
+// a[b] = 123;
+// a[c] = 456;
 
-  for (let i = 0; i < n; i++) {
-    sum += i;
-  }
-  return sum;
+// console.log(a[b]);
+
+// const obj = {
+//   a: "foo",
+//   b: function () {
+//     console.log(this.a);
+//   },
+// };
+
+// const c = obj.b;
+
+// obj.b();
+// c();
+
+// const arr = [1, 2, 3, 4, 5];
+
+// for (var i = 0; i < arr.length; i++) {
+//   setTimeout(function () {
+//     console.log(i);
+//   }, 1000);
+// }
+
+// 2. 'this' is lexically inherited, not dynamically bound
+const obj = {
+  name: "John",
+  regularFunc: function () {
+    console.log(this.name); // 'John'
+  },
+  arrowFunc: () => {
+    console.log(this.name); // undefined (this refers to parent scope)
+  },
 };
 
-// console.log("sum of all number =>", sumOfAllNaturalNums(10));
+// obj.regularFunc()
+// obj.arrowFunc();
 
-function removeDuplicates(arr) {
-  // const uniq = [...new Set(arr)];
-  // return uniq;
-  const unique = [];
-  for (let i = 0; i < arr.length; i++) {
-    if (!unique.includes(arr[i])) {
-      unique.push(arr[i]);
-    }
-  }
-  return unique;
+function calculateDiscount(price, discountPercent) {
+  return price * (1 - discountPercent / 100);
 }
-console.log(removeDuplicates([1, 1, 22, 2, 2, 4, 5, 5, 7]));
+
+// console.log(calculateDiscount(550, 50));
+
+const new1 = import.meta.dirname;
+console.log("1111111111",new1);

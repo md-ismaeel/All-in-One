@@ -1,0 +1,19 @@
+{
+  "name": "node_practice",
+  "version": "1.0.0",
+  "description": "Node.js practice",
+  "main": "app.js",
+  "type":"module",
+ "scripts": {
+  "start": "node app.js",
+  "dev": "node --watch app.js",
+  "fs": "node Built-in-module/fs.js",
+  "path": "node Built-in-module/path.js",
+  "http": "node Built-in-module/http.js"
+},
+  "keywords": [
+    "practice"
+  ],
+  "author": "ismail",
+  "license": "MIT"
+}
